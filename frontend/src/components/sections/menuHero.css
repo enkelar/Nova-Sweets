@@ -1,0 +1,67 @@
+.menu-hero {
+  margin: 0 auto;
+  max-width: 1152px;
+  padding: 0 24px;
+  padding-top: 56px;
+  padding-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .menu-hero {
+    padding-top: 80px;
+  }
+}
+
+.menu-hero-container {
+  max-width: 896px;
+}
+
+.menu-badge {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.menu-title {
+  margin-top: 12px;
+  font-size: 60px !important;
+  line-height: 1.05;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  color: #130f08;
+}
+
+@media (min-width: 768px) {
+  .menu-title {
+    font-size: 96px;
+  }
+}
+
+.menu-accent {
+  color: #9bae87;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.menu-description {
+  margin-top: 16px;
+  max-width: 1024px;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}

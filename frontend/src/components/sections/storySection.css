@@ -1,0 +1,66 @@
+.story-section {
+  background: rgba(155, 174, 135, 0.06);
+  border-top: 1px solid #dee1ca;
+  border-bottom: 1px solid #dee1ca;
+}
+
+.story-container {
+  margin: 0 auto;
+  max-width: 896px;
+  padding: 0 24px;
+  padding-top: 80px;
+  padding-bottom: 112px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .story-container {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+}
+
+.story-badge {
+  display: block;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.story-quote {
+  margin-top: 24px;
+  font-size: 33px !important;
+  line-height: 1.25;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  color: #130f08;
+}
+
+@media (min-width: 768px) {
+  .story-quote {
+    font-size: 48px;
+  }
+}
+
+.story-author {
+  margin-top: 24px;
+  font-size: 16px;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}

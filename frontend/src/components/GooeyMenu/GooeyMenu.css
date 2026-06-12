@@ -1,0 +1,209 @@
+.gooey-menu-wrapper {
+  position: relative;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+/* Toggle button */
+.gooey-toggle {
+  position: relative;
+  z-index: 1001;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #9bae87 0%, #85945e 100%);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff5e6;
+  font-size: 0;
+  box-shadow: 0 2px 8px rgba(155, 174, 135, 0.3);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  filter: drop-shadow(0 1px 2px rgba(19, 15, 8, 0.1));
+}
+
+.gooey-toggle:hover:not(.active) {
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(155, 174, 135, 0.4);
+}
+
+.gooey-toggle.active {
+  background: linear-gradient(135deg, #85945e 0%, #6b7949 100%);
+}
+
+.gooey-toggle-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: #fff5e6;
+}
+
+.gooey-toggle-icon svg {
+  stroke-width: 2.5;
+}
+
+/* Dropdown menu */
+.gooey-menu-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background: linear-gradient(135deg, #fff5e6 0%, #fef8f1 100%);
+  border: 1px solid #e8e3d3;
+  border-radius: 12px;
+  box-shadow: 0 10px 32px rgba(19, 15, 8, 0.12);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px) scale(0.95);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  pointer-events: none;
+  min-width: 180px;
+  z-index: 1000;
+}
+
+.gooey-menu-dropdown.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* Menu items container */
+.gooey-menu-items {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+  gap: 4px;
+}
+
+/* Individual menu item */
+.gooey-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: #130f08;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.gooey-menu-item:hover {
+  background: rgba(155, 174, 135, 0.1);
+}
+
+.gooey-menu-item.active {
+  color: #9bae87;
+  font-weight: 600;
+}
+
+.gooey-menu-item.active .gooey-item-circle {
+  background: linear-gradient(135deg, #9bae87 0%, #85945e 100%);
+  color: #fff5e6;
+  box-shadow: 0 2px 8px rgba(155, 174, 135, 0.3);
+}
+
+/* Icon circle container */
+.gooey-item-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  background: rgba(155, 174, 135, 0.1);
+  color: #130f08;
+  transition: all 0.2s ease;
+}
+
+.gooey-menu-item:hover .gooey-item-circle {
+  background: linear-gradient(135deg, #f5f1ed 0%, #ece6d9 100%);
+  color: #9bae87;
+  transform: scale(1.1);
+  box-shadow: 0 2px 6px rgba(155, 174, 135, 0.2);
+}
+
+/* Item text */
+.gooey-item-text {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: inherit;
+}
+
+/* Backdrop */
+.gooey-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 999;
+  background: transparent;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .gooey-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .gooey-menu-dropdown {
+    min-width: 200px;
+  }
+
+  .gooey-menu-item {
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  .gooey-item-circle {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+  }
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .gooey-toggle,
+  .gooey-menu-item,
+  .gooey-item-circle,
+  .gooey-menu-dropdown {
+    transition: none;
+  }
+
+  .gooey-menu-dropdown.open {
+    transform: translateY(0) scale(1);
+  }
+}

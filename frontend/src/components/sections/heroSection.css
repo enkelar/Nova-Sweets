@@ -1,0 +1,295 @@
+.hero-section {
+  overflow: hidden;
+  background: #fff5e6;
+}
+
+.hero-container {
+  margin: 0 auto;
+  max-width: 1152px;
+  padding: 0 24px;
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+@media (min-width: 768px) {
+  .hero-container {
+    padding-top: 96px;
+    padding-bottom: 128px;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 48px;
+    align-items: center;
+  }
+}
+.hero-content {
+  position: relative;
+  z-index: 10;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.badge-line {
+  height: 1px;
+  width: 32px;
+  background: #9bae87;
+}
+
+.hero-title {
+  margin-top: 20px;
+  font-size: 42px;
+  line-height: 1.1;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  color: #130f08;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 56px;
+  }
+}
+
+.hero-accent {
+  color: #9bae87;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.hero-description {
+  margin-top: 18px;
+  font-size: 15px;
+  color: #130f08;
+  max-width: 100%;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .hero-description {
+    font-size: 16px;
+  }
+}
+.hero-buttons {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.btn-primary {
+  background: #130f08;
+  color: #fff5e6;
+  box-shadow: 0 4px 14px 0 rgba(155, 174, 135, 0.4);
+}
+
+.btn-primary:hover {
+  background: #2a2520;
+}
+
+.btn-secondary {
+  border: 1.5px solid #dee1ca;
+  background: #fff5e6;
+  color: #130f08;
+}
+
+.btn-secondary:hover {
+  background: #fffbf0;
+  border-color: #9bae87;
+}
+
+.hero-stats {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 100%;
+}
+
+.stat-number {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  color: #130f08;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #130f08;
+  margin-top: 4px;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+.hero-image-container {
+  position: relative;
+}
+
+.image-bg {
+  position: absolute;
+  inset: -24px;
+  border-radius: 2rem;
+  background: rgba(155, 174, 135, 0.08);
+  z-index: -10;
+}
+
+.image-wrapper {
+  position: relative;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(19, 15, 8, 0.12);
+}
+
+.hero-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .hero-image {
+    height: 420px;
+    aspect-ratio: auto;
+  }
+}
+
+.image-badge {
+  display: none;
+  position: absolute;
+  left: -32px;
+  bottom: 32px;
+  background: #fff5e6;
+  border: 1.5px solid #dee1ca;
+  border-radius: 1rem;
+  padding: 16px;
+  box-shadow: 0 10px 15px -3px rgba(19, 15, 8, 0.1);
+  align-items: center;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .image-badge {
+    display: flex;
+  }
+}
+
+.logo-icon-small {
+  height: 36px;
+  width: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #9bae87;
+  color: #fff5e6;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.brand-handle {
+  color: #9bae87;
+  font-size: 12px;
+  margin: 0;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+.hero-tags {
+  border-top: 1px solid #dee1ca;
+  border-bottom: 1px solid #dee1ca;
+  background: rgba(155, 174, 135, 0.06);
+  overflow: hidden;
+}
+
+.tags-container {
+  margin: 0 auto;
+  max-width: 1152px;
+  padding: 16px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 16px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}

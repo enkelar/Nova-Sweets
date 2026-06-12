@@ -1,0 +1,205 @@
+/* ============================================================
+   Nova Sweets — Auth CSS (Login / Register)
+   Palette:
+     --brown:   #130f08   (text / headings)
+     --sage:    #9bae87   (accent / focus)
+     --cream:   #fff5e6   (page bg)
+     --beige:   #fff5ef   (input bg / card detail)
+     --border:  #dee1ca
+     --btn-dark:#130f08   (primary button)
+     --btn-adm: #f5e4dc   (secondary button)
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Shell ────────────────────────────────────────────────── */
+.auth-shell {
+  min-height: calc(100vh - 160px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background: #fff5e6;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ── Card ─────────────────────────────────────────────────── */
+.auth-card {
+  width: min(100%, 420px);
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1.5px solid #dee1ca;
+  padding: 40px 36px;
+  box-shadow: 0 20px 48px rgba(19, 15, 8, 0.09);
+}
+
+/* ── Heading ──────────────────────────────────────────────── */
+.auth-card h1 {
+  font-family: "DM Serif Display", serif;
+  font-size: 2rem;
+  color: #130f08;
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+
+/* ── Subtitle copy ────────────────────────────────────────── */
+.auth-copy {
+  color: #4a4a3a;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* ── Form groups ──────────────────────────────────────────── */
+.auth-form .form-group {
+  margin-bottom: 18px;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #130f08;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #dee1ca;
+  background: #fff5ef;
+  color: #130f08;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.93rem;
+  outline: none;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.auth-form input:focus {
+  border-color: #9bae87;
+  box-shadow: 0 0 0 3px rgba(155, 174, 135, 0.18);
+}
+
+.auth-form input::placeholder {
+  color: #a89d94;
+}
+
+/* ── Error message ────────────────────────────────────────── */
+.auth-error {
+  margin: 0 0 18px;
+  color: #7a1a1a;
+  background: #fce8e8;
+  border: 1px solid #f0c0c0;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition:
+    background 0.18s ease,
+    transform 0.12s ease,
+    box-shadow 0.18s ease;
+  white-space: nowrap;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+/* Primary — dark brown */
+.button.primary {
+  background: #130f08;
+  color: #ffffff;
+  width: 100%;
+  margin-top: 6px;
+}
+
+.button.primary:hover {
+  background: #2a2520;
+  box-shadow: 0 4px 14px rgba(19, 15, 8, 0.22);
+}
+
+/* Secondary — admin beige */
+.button.secondary {
+  background: #f5e4dc;
+  color: #130f08;
+}
+
+.button.secondary:hover {
+  background: #edd2c2;
+}
+
+/* ── Footer link (e.g. "Don't have an account?") ─────────── */
+.auth-footer {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4a4a3a;
+}
+
+.auth-footer a {
+  color: #9bae87;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.auth-footer a:hover {
+  color: #7a9465;
+  text-decoration: underline;
+}
+
+/* ── Divider (optional) ───────────────────────────────────── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+  color: #a89d94;
+  font-size: 0.85rem;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #dee1ca;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  .auth-card h1 {
+    font-size: 1.65rem;
+  }
+}

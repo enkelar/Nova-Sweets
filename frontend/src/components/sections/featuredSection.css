@@ -1,0 +1,213 @@
+.featured-section {
+  margin: 0 auto;
+  max-width: 1152px;
+  padding: 0 24px;
+  padding-top: 112px;
+  padding-bottom: 112px;
+}
+
+@media (min-width: 768px) {
+  .featured-section {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+}
+
+.featured-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 60px;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .featured-header {
+    margin-bottom: 80px;
+  }
+}
+
+.featured-badge {
+  display: inline-block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.featured-title {
+  margin-top: 12px;
+  font-size: 46px !important;
+  line-height: 1;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  color: #130f08;
+}
+
+@media (min-width: 768px) {
+  .featured-title {
+    font-size: 80px;
+  }
+}
+
+.featured-link {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #130f08;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.featured-link:hover {
+  color: #9bae87;
+}
+
+@media (min-width: 640px) {
+  .featured-link {
+    display: flex;
+  }
+}
+
+.featured-grid {
+  display: grid;
+  gap: 24px;
+  grid-auto-rows: minmax(min-content, auto);
+  padding-bottom: 24px;
+}
+
+@media (min-width: 640px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .featured-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s ease;
+  position: relative;
+  z-index: 0;
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: rgba(155, 174, 135, 0.06);
+  aspect-ratio: 4/5;
+}
+
+.product-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-category {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 245, 230, 0.95);
+  backdrop-filter: blur(12px);
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.product-info {
+  margin-top: 16px;
+  min-height: 88px;
+}
+
+.product-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.product-name {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Fraunces", Georgia, serif;
+  margin: 0;
+  color: #130f08;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.15;
+}
+
+.product-price {
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #130f08;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+.product-description {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #130f08;
+  line-height: 1.4;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
