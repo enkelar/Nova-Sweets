@@ -2,6 +2,8 @@
 
 A full-stack web application for a dessert café. The app showcases the menu, handles featured products on the homepage, and includes a password-protected admin dashboard for managing menu items.
 
+![nova mockup image](https://github.com/enkelar/Nova-Sweets/blob/6a17b40b340315481105079b6dabcb59f0053dd0/nova-mockup.png)
+
 ---
 
 ## Tech Stack
